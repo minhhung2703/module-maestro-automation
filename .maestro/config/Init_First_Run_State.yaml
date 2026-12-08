@@ -27,42 +27,29 @@ appId: com.thmobile.logomaker
 - repeat:
     times: 8
     commands:
-      # Màn Language nếu xuất hiện
-      - runFlow:
-          when:
-            visible: "Language"
-          commands:
-            - tapOn: "English"
-            - waitForAnimationToEnd:
-                timeout: 1000
-            - tapOn:
-                id: "btnOK"
-            - waitForAnimationToEnd:
-                timeout: 3000
-
       # Màn Onboarding: Bấm Next
       - runFlow:
           when:
-            visible: "Next"
+            visible: "CONTINUE"
           commands:
-            - tapOn: "Next"
+            - tapOn: "CONTINUE"
             - waitForAnimationToEnd:
                 timeout: 2000
 
-      # Màn Onboarding cuối: Bấm Get Start / Get Started
+      # Màn Onboarding cuối: Bấm Continues
       - runFlow:
           when:
-            visible: "Get Start"
+            visible: "CONTINUE"
           commands:
-            - tapOn: "Get Start"
+            - tapOn: "CONTINUE"
             - waitForAnimationToEnd:
                 timeout: 2500
 
       - runFlow:
           when:
-            visible: "Get Started"
+            visible: "CONTINUE"
           commands:
-            - tapOn: "Get Started"
+            - tapOn: "CONTINUE"
             - waitForAnimationToEnd:
                 timeout: 2500
 
